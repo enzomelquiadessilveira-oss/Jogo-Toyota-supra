@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+          <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+              <title>Supra 10.000CV Turbo Drift</title>
+                <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+          <div id="hud">
+                <div id="speed">0 KM/H</div>
+                    <div id="drift">DRIFT: 0 PTS</div>
+                        <div id="modeTag" class="tag">TOYOTA SUPRA: 5.000 CV</div>
+          </div>
+
+            <div style="position:fixed; top:15px; right:15px; display:flex; flex-direction:column; gap:8px; z-index:10;">
+                    <button id="resetBtn" style="position:static;">REINICIAR</button>
+                        <button id="modBtn" style="padding:10px 14px; background:#7c00ff; color:#fff; border:2px solid #d580ff; border-radius:8px; font-weight:bold; font-size:13px;">MOD 10.000 CV: OFF</button>
+            </div>
+
+              <div class="controls">
+                    <div class="group">
+                              <div class="btn" id="left">◀</div>
+                                    <div class="btn" id="right">▶</div>
+                    </div>
+                        <div class="group">
+                                  <div class="btn btn-nitro" id="nitro">NOS</div>
+                                        <div class="btn" id="driftBtn">DRIFT</div>
+                                              <div class="btn btn-brake" id="brake">RÉ</div>
+                                                    <div class="btn btn-gas" id="gas">ACEL</div>
+                        </div>
+                    </div>
+
+                      <script src="https://unpkg.com/three@0.158.0/build/three.min"></script>
+
+                </body>
+                </html>
+
